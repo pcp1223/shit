@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>接大便</title>
+    <link rel="stylesheet" href="poop-catcher.css">
+</head>
+<body>
+    <div id="difficulty-controls">
+        <button class="difficulty-btn" data-level="1">呆呆</button>
+        <button class="difficulty-btn" data-level="2">預設</button>
+        <button class="difficulty-btn" data-level="3">高速</button>
+    </div>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="misses-container">
+            <div id="misses">失誤: 0</div>
+        </div>
+        <div id="score-container">
+            <div id="score">分數: 0</div>
+        </div>
+        <div id="game-over" class="hidden">
+            <h2>遊戲結束</h2>
+            <p>最終分數: <span id="final-score">0</span></p>
+            <button id="restart-button">重新開始</button>
+        </div>
+    </div>
+    <div id="instructions">
+        <p><strong>玩法說明：</strong></p>
+        <p>使用 [←] [→] 鍵移動馬桶，接住從天而降的大便來得分，但要小心！接到玩具會被扣分！</p>
+        <p><strong>圖片說明：</strong></p>
+        <p>若要使用自訂圖片，請將圖片下載後，命名為 <strong>toilet.png</strong> (馬桶)、<strong>poop.png</strong> (大便)、<strong>toy1.png</strong> (玩具1)、<strong>toy2.png</strong> (玩具2) ...等，並與本遊戲檔案放在同一個資料夾內，然後重新整理頁面即可。</p>
+    </div>
+    <script src="poop-catcher.js"></script>
+</body>
+</html>
